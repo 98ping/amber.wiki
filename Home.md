@@ -1,0 +1,1 @@
+Welcome to the amber wiki! Here you will find everything you need to know about amber and how it handles configurations.
