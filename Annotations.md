@@ -15,7 +15,7 @@ You need to have a path annotation in order for your function to be proxied over
 customers:
   bob: "Hello"
 ```
-and for intrinsic pathways:
+and for intrinsic pathways
 ```
 bob: "Hello"
-``
+```
