@@ -13,9 +13,20 @@ or
 You need to have a path annotation in order for your function to be proxied over to the resource container and pulled from. The YAML file for this type of annotation looks like:
 ```yml
 customers:
-  bob: "Hello"
+  yourvalue: "Hello"
 ```
 and for intrinsic pathways
+```yml
+yourvalue: "Hello"
 ```
-bob: "Hello"
+
+# Identification Annotations
+
+There is only one annotation when using identification, and that is
+```kotlin
+@EntryName("bob")
+```
+What this does is it tells amber what to name your YAML entry as. In this example, it would look like:
+```yml
+bob: value
 ```
