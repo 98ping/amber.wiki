@@ -30,3 +30,26 @@ What this does is it tells amber what to name your YAML entry as. In this exampl
 ```yml
 bob: value
 ```
+
+# Defaults
+
+Most localization libraries that use the same methods that I am only support strings, but using amber you can use most primitive types that are commonly used in configurations. The annotations go as followed:
+
+```kotlin
+@DefaultString("Hey")
+@DefaultInteger(20)
+@DefaultBoolean(true)
+@DefaultLong(1000L)
+@DefaultDouble(2.2)
+```
+
+In order to utilize all of these annotations, you must ensure that your return type is the same as the type of default you are targeting. An example of this is:
+
+```kotlin
+@Intrinsic
+@EntryName("cookies")
+@DefaultInteger(2)
+fun onCookiesFetch() : Int
+```
+
+This will return the proper value when accessing it from a code standpoint.
