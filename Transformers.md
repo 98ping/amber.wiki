@@ -11,13 +11,15 @@ object URLTransformer : Transformer<URL>
     {
        return URL(value)
     }
-}```
+}
+```
 
 This allows you to use the code:
 ```kotlin
     @EntryName("joesWebsite")
     @Intrinsic
     @DefaultString("https://youtube.com")
-    fun onJoeWebsite() : URL```
+    fun onJoeWebsite() : URL
+```
 
 which will return the url that is inside of the config.
